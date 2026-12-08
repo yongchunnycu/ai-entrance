@@ -20,31 +20,31 @@
     "notes": "topicCluster 現支援字串或陣列格式；audience 請使用 audience_list 中的固定值；前端篩選 UI 依 _meta.topic_clusters 與 _meta.audience_list 連動"
   },
   "articles": [
-    {
-      "id": "nycu-lib-2025-001",
-      "title": "善用 AI 工具加速文獻回顧：以 Elicit 與 ResearchRabbit 為例",
-      "url": "https://news.lib.nycu.edu.tw/2025/12/ai-literature-review-tools/",
-      "postDate": "2025-12-10",
-      "imageUrl": "https://images.unsplash.com/photo-1655720031554-a929595ffad7?w=800&q=80",
-      "shortSummary": "介紹兩款 AI 文獻搜尋輔助工具 Elicit 與 ResearchRabbit，幫助大學生快速釐清研究脈絡，不再為「從哪裡找文獻」而困惑。",
-      "longSummary": "這篇文章深入介紹 Elicit 與 ResearchRabbit 兩款 AI 驅動的學術文獻探索工具。Elicit 能根據你的研究問題自動萃取論文重點，幫你在幾分鐘內掃描上百篇文獻；ResearchRabbit 則以互動式地圖呈現論文間的引用關係，讓你快速掌握領域核心研究。本文適合剛開始進行專題或畢業論文的大學生，能幫助你在短時間內掌握一個研究領域的全貌。",
+   {
+      "id": "nycu-lib-demo-001",
+      "title": "AI 如何幫研究生更快找到研究缺口？WoS RA 校園應用分享",
+      "url": "https://news.lib.nycu.edu.tw/researches/ai-%e5%a6%82%e4%bd%95%e5%b9%ab%e7%a0%94%e7%a9%b6%e7%94%9f%e6%9b%b4%e5%bf%ab%e6%89%be%e5%88%b0%e7%a0%94%e7%a9%b6%e7%bc%ba%e5%8f%a3%ef%bc%9f-wos-ra-%e6%a0%a1%e5%9c%92%e6%87%89%e7%94%a8%e5%88%86/",
+      "postDate": "2025-12-15",
+      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=80",
+      "shortSummary": "介紹 Web of Science Research Assistant（WoS RA）如何結合生成式 AI 與引文資料庫，協助研究生快速盤點文獻脈絡並找出研究缺口。",
+      "longSummary": "尋找研究缺口（Research Gap）往往是研究生展開論文時最耗時的階段。本文介紹陽明交大圖書館引進的 Web of Science Research Assistant（WoS RA）校園應用案例，示範如何透過自然語言提問、視覺化文獻脈絡與主題趨勢分析，在龐大的學術文獻中精準定位尚未被充分探討的研究方向。",
       "topicCluster": [
         "AI研究工具",
         "研究方法"
       ],
       "tags": [
-        "Elicit",
-        "ResearchRabbit",
-        "文獻搜尋",
-        "AI工具",
-        "學術研究"
+        "WoS RA",
+        "Web of Science",
+        "研究缺口",
+        "文獻探索",
+        "AI研究工具"
       ],
-      "audience": "大學部學生",
+      "audience": "新手研究生",
       "display": true,
       "featured": true,
-      "lastReviewed": "2025-12-12",
-      "updatedAt": "2025-12-12T14:30:00+08:00",
-      "note": "精選推薦，適合入學導覽使用"
+      "lastReviewed": "2025-12-15",
+      "updatedAt": "2025-12-15T10:00:00+08:00",
+      "note": ""
     },
     {
       "id": "nycu-lib-2025-002",
