@@ -21,55 +21,29 @@
   },
   "articles": [
     {
-      "id": "nycu-lib-demo-001",
-      "title": "2026 研究攻略營系列｜從寫作到修稿：AI 在研究溝通中的應用",
-      "url": "https://news.lib.nycu.edu.tw/researches/2026-%e7%a0%94%e7%a9%b6%e6%94%bb%e7%95%a5%e7%87%9f%e7%b3%bb%e5%88%97-%e5%be%9e%e5%af%ab%e4%bd%9c%e5%88%b0%e4%bf%ae%e7%a8%bf%ef%bc%9aai-%e5%9c%a8%e7%a0%94%e7%a9%b6%e6%ba%9d%e9%80%9a%e4%b8%ad%e7%9a%84/",
-      "postDate": "2026-04-15",
-      "imageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800&q=80",
-      "shortSummary": "從論文草擬、英文潤飾到同儕審查修稿回覆，掌握生成式 AI 在學術溝通各階段的輔助策略與倫理界線。",
-      "longSummary": "本篇整理 2026 研究攻略營講座精華，探討 AI 如何協助學生突破學術英文寫作瓶頸。內容涵蓋結構梳理、語氣潤飾、回應審稿意見（Response to Reviewers）的提示詞技巧，並提醒學術誠信與原創性把關原則。",
+      "id": "nycu-lib-demo-019",
+      "title": "NYCU LIBRARY · 2026 新生圖書館指引",
+      "url": "https://news.lib.nycu.edu.tw/researches/resource-guide/%e6%96%b0%e7%94%9f%e6%8c%87%e5%bc%95/",
+      "postDate": "2026-08-25",
+      "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2018/11/1280-x-720-%E5%83%8F%E7%B4%A0-1280-x-720-%E5%83%8F%E7%B4%A0.png",
+      "shortSummary": "剛踏入陽明交大校園？一頁掌握兩校區館舍空間、借閱權限、電子資源查詢與新生專屬學習支援服務。",
+      "longSummary": "為歡迎大一新生與新進研究生加入 NYCU，圖書館彙整最實用的入門懶人包：從陽明與交大校區開館時間、空間預約、館藏整合查詢系統操作，到校外連線設定與利用教育課程，帶你快速解鎖大學期間最強大的學習基地。",
       "topicCluster": [
-        "AI研究工具",
-        "研究方法"
+        "圖書館服務",
+        "學術資源"
       ],
       "tags": [
-        "研究攻略營",
-        "學術寫作",
-        "AI潤稿",
-        "研究溝通",
-        "論文修稿"
+        "新生指引",
+        "圖書館導覽",
+        "館藏查詢",
+        "空間借用",
+        "新生必讀"
       ],
       "audience": "大學部學生",
       "display": true,
       "featured": true,
       "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:01:00+08:00",
-      "note": ""
-    },
-    {
-      "id": "nycu-lib-demo-002",
-      "title": "2025 研究攻略營系列｜如何運用公開資料庫和圖書館資源？",
-      "url": "https://news.lib.nycu.edu.tw/researches/2025-%e7%a0%94%e7%a9%b6%e6%94%bb%e7%95%a5%e7%87%9f%e7%b3%bb%e5%88%97-%e5%a6%82%e4%bd%95%e9%81%8b%e7%94%a8%e5%85%ac%e9%96%8b%e8%b3%87%e6%96%99%e5%ba%ab%e5%92%8c%e5%9c%96%e6%9b%b8%e9%a4%a8%e8%b3%87/",
-      "postDate": "2025-10-20",
-      "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2025/10/%E6%A5%8A%E6%99%BA%E5%82%91%E6%95%99%E6%8E%88%E8%AC%9B%E5%BA%A7-1024x765.jpg",
-      "shortSummary": "結合開放取用（Open Access）公開資料庫與陽明交大圖書館館藏電子資源，打造高效能的研究資料蒐集策略。",
-      "longSummary": "面對海量網路資訊，研究者該如何兼顧檢索廣度與資料可信度？透過楊智傑教授講座分享，帶你認識開放科學時代下各類公開資料庫的檢索技巧，並善用圖書館訂閱的專業全文資料庫互補，快速取得高品質研究素材。",
-      "topicCluster": [
-        "學術資源",
-        "研究方法"
-      ],
-      "tags": [
-        "研究攻略營",
-        "公開資料庫",
-        "圖書館資源",
-        "文獻蒐集",
-        "開放取用"
-      ],
-      "audience": "新手研究生",
-      "display": true,
-      "featured": true,
-      "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:01:00+08:00",
+      "updatedAt": "2026-12-08T11:30:00+08:00",
       "note": ""
     },
     {
@@ -79,7 +53,7 @@
       "postDate": "2026-10-05",
       "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2026/10/1001-2-Cover.jpg",
       "shortSummary": "面對生成式 AI 浪潮，大學生該如何培養提問力、批判性思考與自主學習習慣，避免淪為工具的被動使用者？",
-      "longSummary": "AI 工具日新月異，單純背誦標準答案已不足以應對未來挑戰。本文整理盧郁安教授講座重點，探討大學生在 AI 時代應具備的核心素養：從學會精準提問、查核事實真偽，到將 AI 轉化為個人專屬學習教練的實踐心法。",
+      "longSummary": "AI 工具日新月異，單純背誦標準答案已不足以應對未來挑戰。本文整理圖書館 AI 講帖講座重點，探討大學生在 AI 時代應具備的核心素養：從學會精準提問、查核事實真偽，到將 AI 轉化為個人專屬學習教練的實踐心法。",
       "topicCluster": [
         "AI研究工具"
       ],
@@ -94,7 +68,85 @@
       "display": true,
       "featured": true,
       "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:01:00+08:00",
+      "updatedAt": "2026-12-08T11:30:00+08:00",
+      "note": ""
+    },
+    {
+      "id": "nycu-lib-demo-020",
+      "title": "AI 如何幫研究生更快找到研究缺口？— WOS RA 校園應用分享",
+      "url": "https://news.lib.nycu.edu.tw/researches/ai-%e5%a6%82%e4%bd%95%e5%b9%ab%e7%a0%94%e7%a9%b6%e7%94%9f%e6%9b%b4%e5%bf%ab%e6%89%be%e5%88%b0%e7%a0%94%e7%a9%b6%e7%bc%ba%e5%8f%a3%ef%bc%9f-wos-ra-%e6%a0%a1%e5%9c%92%e6%87%89%e7%94%a8%e5%88%86/",
+      "postDate": "2026-01-21",
+      "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2026/01/AI-%E5%A6%82%E4%BD%95%E5%B9%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%9B%B4%E5%BF%AB%E6%89%BE%E5%88%B0%E7%A0%94%E7%A9%B6%E7%BC%BA%E5%8F%A3%EF%BC%9F.png",
+      "shortSummary": "運用 Web of Science Research Assistant（WOS RA）代理式 AI 與引文資料庫，快速盤點文獻脈絡並鎖定研究切入點。",
+      "longSummary": "寫論文最卡關的往往不是實驗，而是跨領域文獻回顧與尋找研究缺口。本文分享陽明交大圖書館引進的 Web of Science Research Assistant（WOS RA）校園應用經驗，示範如何透過對話式提問、主題趨勢與引用網絡分析，加速掌握領域全貌。",
+      "topicCluster": [
+        "AI研究工具",
+        "研究方法"
+      ],
+      "tags": [
+        "WOS RA",
+        "Web of Science",
+        "研究缺口",
+        "文獻回顧",
+        "AI研究助理"
+      ],
+      "audience": "新手研究生",
+      "display": true,
+      "featured": true,
+      "lastReviewed": "2026-12-08",
+      "updatedAt": "2026-12-08T11:30:00+08:00",
+      "note": ""
+    },
+    {
+      "id": "nycu-lib-demo-001",
+      "title": "2026 研究攻略營系列 從寫作到修稿：AI 在研究溝通中的角色",
+      "url": "https://news.lib.nycu.edu.tw/researches/2026-%e7%a0%94%e7%a9%b6%e6%94%bb%e7%95%a5%e7%87%9f%e7%b3%bb%e5%88%97-%e5%be%9e%e5%af%ab%e4%bd%9c%e5%88%b0%e4%bf%ae%e7%a8%bf%ef%bc%9aai-%e5%9c%a8%e7%a0%94%e7%a9%b6%e6%ba%9d%e9%80%9a%e4%b8%ad%e7%9a%84/",
+      "postDate": "2026-04-15",
+      "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2026/10/%E7%9B%A7%E9%83%81%E5%AE%89-%E6%95%99%E6%8E%88-1024-x-768-%E5%83%8F%E7%B4%A0-1024x765.png",
+      "shortSummary": "從論文草擬、英文潤飾到同儕審查修稿回覆，掌握生成式 AI 在研究溝通各階段的輔助角色與倫理界線。",
+      "longSummary": "本篇整理盧郁安教授於研究攻略營的講座精華，探討 AI 如何協助學生突破學術英文寫作瓶頸。內容涵蓋結構梳理、語氣潤飾、回應審稿意見（Response to Reviewers）的提示詞策略，並提醒學術誠信與原創性把關原則。",
+      "topicCluster": [
+        "AI研究工具",
+        "研究方法"
+      ],
+      "tags": [
+        "研究攻略營",
+        "學術寫作",
+        "AI潤稿",
+        "研究溝通",
+        "論文修稿"
+      ],
+      "audience": "大學部學生",
+      "display": true,
+      "featured": false,
+      "lastReviewed": "2026-12-08",
+      "updatedAt": "2026-12-08T11:30:00+08:00",
+      "note": ""
+    },
+    {
+      "id": "nycu-lib-demo-002",
+      "title": "2025 研究攻略營系列 如何運用公開資料庫和圖書館資源進行醫學人工智慧研究",
+      "url": "https://news.lib.nycu.edu.tw/researches/2025-%e7%a0%94%e7%a9%b6%e6%94%bb%e7%95%a5%e7%87%9f%e7%b3%bb%e5%88%97-%e5%a6%82%e4%bd%95%e9%81%8b%e7%94%a8%e5%85%ac%e9%96%8b%e8%b3%87%e6%96%99%e5%ba%ab%e5%92%8c%e5%9c%96%e6%9b%b8%e9%a4%a8%e8%b3%87/",
+      "postDate": "2025-10-20",
+      "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2025/10/%E6%A5%8A%E6%99%BA%E5%82%91%E6%95%99%E6%8E%88%E8%AC%9B%E5%BA%A7-1024x765.jpg",
+      "shortSummary": "透過醫學系楊智傑教授講座分享，結合公開資料庫與圖書館專業電子資源，展開高效率醫學人工智慧研究。",
+      "longSummary": "進行醫學 AI 跨領域研究時，如何兼顧臨床資料取得與實證醫學文獻查證？楊智傑教授在 2025 研究攻略營中，示範如何整合公開醫學資料集與陽明交大圖書館訂閱的生醫資料庫資源，建立紮實的研究素材基礎。",
+      "topicCluster": [
+        "學術資源",
+        "AI研究工具"
+      ],
+      "tags": [
+        "研究攻略營",
+        "醫學人工智慧",
+        "公開資料庫",
+        "圖書館資源",
+        "生醫研究"
+      ],
+      "audience": "新手研究生",
+      "display": true,
+      "featured": false,
+      "lastReviewed": "2026-12-08",
+      "updatedAt": "2026-12-08T11:30:00+08:00",
       "note": ""
     },
     {
@@ -120,33 +172,33 @@
       "display": true,
       "featured": false,
       "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:01:00+08:00",
+      "updatedAt": "2026-12-08T11:30:00+08:00",
       "note": ""
     },
     {
       "id": "nycu-lib-demo-005",
-      "title": "Wiley 學術資源與開放取用期刊發表支援指南",
+      "title": "【支援發表】Wiley Open Access（OA）期刊投稿優惠方案(Open Access Publishing Support)",
       "url": "https://news.lib.nycu.edu.tw/researches/7951/",
       "postDate": "2024-03-18",
       "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2024/03/wiley05.jpg",
-      "shortSummary": "認識 Wiley 線上圖書館豐富期刊與電子書資源，並善用聯盟協議享有開放取用（OA）投稿費用優惠。",
-      "longSummary": "Wiley 涵蓋生醫、工程、理學與人文社科等多元領域核心期刊。本文介紹如何透過陽明交大圖書館存取 Wiley Online Library 全文資源，並整理通訊作者投稿 Wiley 混合型與金色 OA 期刊時的優惠申請步驟。",
+      "shortSummary": "陽明交大通訊作者投稿 Wiley 旗下指定期刊，可享開放取用（OA）文章處理費（APC）優惠或全額減免支持。",
+      "longSummary": "透過台灣學術電子書暨資料庫聯盟與 Wiley 協議，本校通訊作者投稿 Wiley 混合型（Hybrid）與金色（Gold）OA 期刊時可申請 APC 優惠。本文完整說明適用期刊清單查詢、機構認證條件與審核申請步驟。",
       "topicCluster": [
         "學術資源",
         "圖書館服務"
       ],
       "tags": [
         "Wiley",
-        "電子期刊",
         "開放取用",
+        "APC優惠",
         "支援發表",
-        "資料庫應用"
+        "期刊投稿"
       ],
       "audience": "資深研究者",
       "display": true,
       "featured": false,
       "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:01:00+08:00",
+      "updatedAt": "2026-12-08T11:30:00+08:00",
       "note": ""
     },
     {
@@ -171,7 +223,7 @@
       "display": true,
       "featured": false,
       "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:05:00+08:00",
+      "updatedAt": "2026-12-08T11:30:00+08:00",
       "note": ""
     },
     {
@@ -197,7 +249,7 @@
       "display": true,
       "featured": false,
       "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:01:00+08:00",
+      "updatedAt": "2026-12-08T11:30:00+08:00",
       "note": ""
     },
     {
@@ -206,28 +258,28 @@
       "url": "https://news.lib.nycu.edu.tw/researches/writing-research-papers/%e6%89%be%e5%88%b0%e5%be%88%e5%a4%9a%e6%96%87%e7%8d%bb%e4%b9%8b%e5%be%8c%ef%bc%8c%e6%88%91%e5%80%91%e9%82%84%e7%9c%8b%e5%be%97%e8%a6%8b%e7%ad%94%e6%a1%88%e5%a6%82%e4%bd%95%e5%bd%a2%e6%88%90%e5%97%8e/",
       "postDate": "2026-07-20",
       "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2026/07/20260720_COVER.png",
-      "shortSummary": "下載了上百篇 PDF 卻不知從何整理？學習從「蒐集文獻」進階到「綜合分析與論點建構」的閱讀心法。",
-      "longSummary": "文獻回顧不只是摘要的堆疊，而是要看見學術對話的演變脈絡。本文探討當手邊累積大量文獻後，如何透過比較研究方法、對照正反證據與建立文獻矩陣（Literature Matrix），從零散資訊中提煉出屬於自己的研究論點。",
+      "shortSummary": "理解不同學術資料庫與開放索引（如 OpenAlex、WoS、Scopus）的收錄差異，在 AI 輔助文獻整理時守住證據品質。",
+      "longSummary": "用 Google Scholar 或 Deep Research 生成報告後，文獻就算找齊了嗎？本文比較不同書目資料庫與 OpenAlex 開放索引的涵蓋範圍差異，提醒研究者在仰賴 AI 彙整文獻時，更需看清資料來源偏誤與論點形成的脈絡。",
       "topicCluster": [
         "研究方法"
       ],
       "tags": [
         "文獻回顧",
-        "文獻整理",
+        "OpenAlex",
+        "資料庫比較",
         "學術閱讀",
-        "論點建構",
-        "論文寫作"
+        "證據評估"
       ],
       "audience": "新手研究生",
       "display": true,
       "featured": false,
       "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:01:00+08:00",
+      "updatedAt": "2026-12-08T11:30:00+08:00",
       "note": ""
     },
     {
       "id": "nycu-lib-demo-009",
-      "title": "6294 頁資料，怎麼真的做成一篇論文？",
+      "title": "6,294 頁資料，怎麼真的做成一篇論文？",
       "url": "https://news.lib.nycu.edu.tw/researches/writing-research-papers/6294-%e9%a0%81%e8%b3%87%e6%96%99%ef%bc%8c%e6%80%8e%e9%ba%bc%e7%9c%9f%e7%9a%84%e5%81%9a%e6%88%90%e4%b8%80%e7%af%87%e8%ab%96%e6%96%87%ef%bc%9f/",
       "postDate": "2026-06-08",
       "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2026/06/%E5%B0%81%E9%9D%A2%E5%9C%96_20260608.png",
@@ -247,12 +299,12 @@
       "display": true,
       "featured": false,
       "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:01:00+08:00",
+      "updatedAt": "2026-12-08T11:30:00+08:00",
       "note": ""
     },
     {
       "id": "nycu-lib-demo-010",
-      "title": "投稿期刊怎麼選？善用 Web of Science、JCR 與 EndNote 2025 的研究工具",
+      "title": "投稿期刊怎麼選？ 善用 Web of Science、JCR 與 EndNote 2025 的研究工具",
       "url": "https://news.lib.nycu.edu.tw/researches/%e6%8a%95%e7%a8%bf%e6%9c%9f%e5%88%8a%e6%80%8e%e9%ba%bc%e9%81%b8%ef%bc%9f-%e5%96%84%e7%94%a8-web-of-science%e3%80%81jcr-%e8%88%87-endnote-2025-%e7%9a%84%e7%a0%94%e7%a9%b6%e5%b7%a5%e5%85%b7/",
       "postDate": "2026-03-12",
       "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2026/03/%E7%A0%94%E7%A9%B6%E8%88%87%E6%8A%95%E7%A8%BF%E6%B5%81%E7%A8%8B%E4%B8%AD%E7%9A%84%E5%B7%A5%E5%85%B7%E6%87%89%E7%94%A8-%E9%83%A8%E8%90%BD%E6%A0%BC%E5%9C%96%E7%89%87-1024x765.png",
@@ -273,7 +325,7 @@
       "display": true,
       "featured": false,
       "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:01:00+08:00",
+      "updatedAt": "2026-12-08T11:30:00+08:00",
       "note": ""
     },
     {
@@ -288,198 +340,3 @@
         "AI研究工具",
         "學術資源"
       ],
-      "tags": [
-        "Reaxys",
-        "化學資料庫",
-        "AI逆合成",
-        "化學研究",
-        "專業資料庫"
-      ],
-      "audience": "大學部學生",
-      "display": true,
-      "featured": false,
-      "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:01:00+08:00",
-      "note": ""
-    },
-    {
-      "id": "nycu-lib-demo-012",
-      "title": "關鍵詞不是越多越好：如何建立有效的檢索策略？",
-      "url": "https://news.lib.nycu.edu.tw/researches/%e9%97%9c%e9%8d%b5%e8%a9%9e%e4%b8%8d%e6%98%af%e8%b6%8a%e5%a4%9a%e8%b6%8a%e5%a5%bd%ef%bc%9a%e5%a6%82%e4%bd%95%e5%bb%ba%e7%ab%8b%e6%9c%89%e6%95%88%e7%9a%84%e6%aa%a2%e7%b4%a2%e7%ad%96%e7%95%a5%ef%bc%9f/",
-      "postDate": "2026-02-18",
-      "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2026/02/%E9%97%9C%E9%8D%B5%E8%A9%9E%E4%B8%8D%E6%98%AF%E8%B6%8A%E5%A4%9A%E8%B6%8A%e5%a5%bd%ef%bc%9a%e5%a6%82%e4%bd%95%e5%bb%ba%e7%ab%8b%e6%9c%89%e6%95%88%e7%9a%84%e6%aa%a2%e7%b4%a2%e7%ad%96%e7%95%a5%ef%bc%9f.png",
-      "shortSummary": "掌握布林邏輯（AND/OR/NOT）、同義字擴展與切截符號技巧，避免檢索結果過多雜訊或漏掉關鍵文獻。",
-      "longSummary": "在學術資料庫輸入一長串關鍵詞，結果往往是「零筆資料」或「上萬筆無關文章」。本文教你如何區分核心詞與同義詞，靈活運用布林邏輯運算元、引號精確比對與控制詞彙（如 MeSH），打造可重複驗證的高效檢索式。",
-      "topicCluster": [
-        "研究方法"
-      ],
-      "tags": [
-        "檢索策略",
-        "關鍵字",
-        "布林邏輯",
-        "資料庫檢索",
-        "資訊素養"
-      ],
-      "audience": "新手研究生",
-      "display": true,
-      "featured": false,
-      "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:01:00+08:00",
-      "note": ""
-    },
-    {
-      "id": "nycu-lib-demo-013",
-      "title": "認識領域權重引用影響力（FWCI）：跨學科評估學術影響力的關鍵指標",
-      "url": "https://news.lib.nycu.edu.tw/researches/aboutfwci/",
-      "postDate": "2025-05-22",
-      "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2025/05/FWCI-1024x765.png",
-      "shortSummary": "不同學科的引用次數基準不同，透過 FWCI 指標公平衡量論文相對於全球同領域平均水準的學術影響力。",
-      "longSummary": "生醫領域與工程、人文領域的論文平均引用次數差異極大，直接比較總引用數容易失真。本文深入淺出解析 Field-Weighted Citation Impact（FWCI）的計算邏輯、判讀標準（大於 1 代表高於全球平均），以及在 SciVal 中的查詢應用。",
-      "topicCluster": [
-        "學術資源"
-      ],
-      "tags": [
-        "FWCI",
-        "學術影響力",
-        "研究評鑑",
-        "SciVal",
-        "引文指標"
-      ],
-      "audience": "資深研究者",
-      "display": true,
-      "featured": false,
-      "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:01:00+08:00",
-      "note": ""
-    },
-    {
-      "id": "nycu-lib-demo-014",
-      "title": "投稿選刊全攻略：從策略、評估到善用圖書館資源",
-      "url": "https://news.lib.nycu.edu.tw/researches/resource-guide/%e6%8a%95%e7%a8%bf%e9%81%b8%e5%88%8a%e5%85%a8%e6%94%bb%e7%95%a5%ef%bc%9a%e5%be%9e%e7%ad%96%e7%95%a5%e3%80%81%e8%a9%95%e4%bc%b0%e5%88%b0%e5%96%84%e7%94%a8%e5%9c%96%e6%9b%b8%e9%a4%a8%e8%b3%87%e6%ba%90/",
-      "postDate": "2025-12-10",
-      "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2025/12/%E7%82%BA%E4%BD%A0%E7%9A%84%E7%A0%94%E7%A9%B6%E6%89%BE%E5%88%B0%E6%9C%80%E4%BD%B3%E7%99%BC%E5%B1%95%E5%B9%B3%E5%8F%B0-1360x765.png",
-      "shortSummary": "完整整理投稿前選刊評估清單，教你避開掠奪性期刊陷阱，善用圖書館工具為研究成果找到最佳發表平台。",
-      "longSummary": "投稿是一場策略戰，除了看影響因子，還需評估審稿週期、讀者受眾、開放取用政策與期刊真實性。本篇資源指南彙整選刊五步驟，並列出陽明交大圖書館提供的指標查詢工具與掠奪性期刊辨識資源，助你安心投稿。",
-      "topicCluster": [
-        "學術資源",
-        "圖書館服務"
-      ],
-      "tags": [
-        "投稿選刊",
-        "掠奪性期刊",
-        "期刊評估",
-        "資源指南",
-        "學術發表"
-      ],
-      "audience": "資深研究者",
-      "display": true,
-      "featured": false,
-      "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:01:00+08:00",
-      "note": ""
-    },
-    {
-      "id": "nycu-lib-demo-015",
-      "title": "遠距教學，圖書館 Can Help！線上資源與數位支援服務總整理",
-      "url": "https://news.lib.nycu.edu.tw/researches/%e9%81%a0%e8%b7%9d%e6%95%99%e5%ad%b8-%e5%9c%96%e6%9b%b8%e9%a4%a8can-help/",
-      "postDate": "2020-07-15",
-      "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2020/07/DL00.jpg",
-      "shortSummary": "無論身在何處，透過校外連線認證、電子教科書、指定參考書數位化與線上參考諮詢，隨時隨地享受圖書館支援。",
-      "longSummary": "面對遠距教學與數位學習需求，圖書館整理了全方位的線上支援服務清單：包含如何設定校外連線存取電子資源、課程指定參考書電子版申請、線上利用教育課程預約，以及館員即時線上諮詢管道，讓教學與研究不中斷。",
-      "topicCluster": [
-        "圖書館服務",
-        "館員忙什麼？"
-      ],
-      "tags": [
-        "遠距教學",
-        "校外連線",
-        "電子資源",
-        "圖書館服務",
-        "線上諮詢"
-      ],
-      "audience": "一般教職員",
-      "display": true,
-      "featured": false,
-      "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:01:00+08:00",
-      "note": ""
-    },
-    {
-      "id": "nycu-lib-demo-016",
-      "title": "關於學位論文的授權與公開，你必須要知道的事",
-      "url": "https://news.lib.nycu.edu.tw/thesis-submission/%e9%97%9c%e6%96%bc%e5%ad%b8%e4%bd%8d%e8%ab%96%e6%96%87%e7%9a%84%e6%8e%88%e6%ac%8a%e8%88%87%e5%85%ac%e9%96%8b%ef%bc%8c%e4%bd%a0%e5%bf%85%e9%a0%88%e8%a6%81%e7%9f%a5%e9%81%93%e7%9a%84/",
-      "postDate": "2025-12-23",
-      "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2025/12/ChatGPT-Image-2025%E5%B9%B412%E6%9C%8823%E6%97%A5-%E4%B8%8A%E5%8D%8811_47_18-1360x765.png",
-      "shortSummary": "畢業季必讀！一次搞懂博碩士學位論文電子檔授權選項、延後公開申請條件與紙本繳交規範。",
-      "longSummary": "準備口試與辦理離校手續的畢業生看過來！學位論文涉及智慧財產權、專利申請與期刊發表考量，本文詳細說明立即公開與延後公開的法規依據、申請證明文件準備方式，以及陽明交大博碩士論文系統上傳審核重點。",
-      "topicCluster": [
-        "圖書館服務"
-      ],
-      "tags": [
-        "學位論文",
-        "論文授權",
-        "延後公開",
-        "畢業離校",
-        "智慧財產權"
-      ],
-      "audience": "新手研究生",
-      "display": true,
-      "featured": false,
-      "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:01:00+08:00",
-      "note": ""
-    },
-    {
-      "id": "nycu-lib-demo-017",
-      "title": "2025「推動 ORCID 應用於研究環境」研討會活動紀實",
-      "url": "https://news.lib.nycu.edu.tw/%e6%b4%bb%e5%8b%95%e5%a0%b1%e5%b0%8e/other-activities/2025%e3%80%8c%e6%8e%a8%e5%8b%95-orcid-%e6%87%89%e7%94%a8%e6%96%bc%e7%a0%94%e7%a9%b6%e7%92%b0%e5%a2%83%e3%80%8d%e7%a0%94%e8%a8%8e%e6%9c%83/",
-      "postDate": "2025-08-20",
-      "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2025/08/2025-ORCiDatNYCU-1536x864.jpg",
-      "shortSummary": "陽明交大圖書館舉辦全國性 ORCID 研討會，串聯研究人員唯一識別碼與學術機構典藏系統，展現館員推動開放科學幕後能量。",
-      "longSummary": "同名同姓常常讓學術著作歸屬混亂？陽明交大圖書館長期深耕研究識別碼推廣，於 2025 年主辦「推動 ORCID 應用於研究環境」研討會，邀集國內外專家交流 ORCID 與機構典藏、投稿系統整合經驗，紀錄館員在學術基礎建設背後的推動歷程。",
-      "topicCluster": [
-        "館員忙什麼？",
-        "學術資源"
-      ],
-      "tags": [
-        "ORCID",
-        "研究人員識別碼",
-        "研討會紀實",
-        "機構典藏",
-        "開放科學"
-      ],
-      "audience": "全體讀者",
-      "display": true,
-      "featured": false,
-      "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:01:00+08:00",
-      "note": ""
-    },
-    {
-      "id": "nycu-lib-demo-018",
-      "title": "文獻也有愛恨情仇，用 WOS「引用關係」一探究竟",
-      "url": "https://news.lib.nycu.edu.tw/researches/%e6%96%87%e7%8d%bb%e4%b9%9f%e6%9c%89%e6%84%9b%e6%81%a8%e6%83%85%e4%bb%87%ef%bc%8c%e7%94%a8-wos%e3%80%8c%e5%bc%95%e7%94%a8%e9%97%9c%e4%bf%82%e3%80%8d%e4%b8%80%e6%8e%a2%e7%a9%b6%e7%ab%9f/",
-      "postDate": "2026-11-21",
-      "imageUrl": "https://news.lib.nycu.edu.tw/wp-content/uploads/2026/11/1-1.png",
-      "shortSummary": "解析引用、共被引與書目耦合概念，並運用 Web of Science「分類引用項目」功能，看清後續研究是背景提及、支持還是反駁。",
-      "longSummary": "學術文獻背後都有自己的社交圈，引用並不代表全然認同。本文介紹引用與被引用、共被引（Co-citation）及書目耦合（Bibliographic Coupling）的文獻關聯邏輯，並實作示範如何透過 Web of Science 的 5 種引用功能分類（背景、基礎/使用、支持、討論、反駁），掌握學界對特定論文的真實評價。",
-      "topicCluster": [
-        "研究方法",
-        "學術資源"
-      ],
-      "tags": [
-        "Web of Science",
-        "引用關係",
-        "共被引",
-        "書目耦合",
-        "引文分析"
-      ],
-      "audience": "資深研究者",
-      "display": true,
-      "featured": false,
-      "lastReviewed": "2026-12-08",
-      "updatedAt": "2026-12-08T11:05:00+08:00",
-      "note": ""
-    }
-  ]
-}
